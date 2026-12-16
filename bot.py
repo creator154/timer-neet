@@ -434,7 +434,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
         "📊 <code>/active</code>\n\n"
         "━━━━━━━━━━━━━━\n\n"
         "👥 <b>𝗪𝗮𝗻𝘁 𝘁𝗵𝗶𝘀 𝗶𝗻 𝘆𝗼𝘂𝗿 𝗴𝗿𝗼𝘂𝗽?</b>\n"
-        "📩 <b>𝗖𝗼𝗻𝘁𝗮𝗰𝘁:</b> <b>@SumitTripathi</b>\n\n"
+        "📩 <b>𝗖𝗼𝗻𝘁𝗮𝗰𝘁:</b> <b>@HeySumit</b>\n\n"
         "━━━━━━━━━━━━━━"
     )
 
